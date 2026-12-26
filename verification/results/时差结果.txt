@@ -1,0 +1,9 @@
+{"delay":0,"samples":{"bedroom":800,"outside":7470,"hearth_room":4238,"observation_room":3913,"kitchen_room":3579},"ends":{"kitchen_room":200}}
+{"delay":2,"samples":{"outside":6670,"hearth_room":4238,"observation_room":3913,"kitchen_room":5179},"ends":{"kitchen_room":200}}
+{"delay":5,"samples":{"outside":4270,"hearth_room":4367,"observation_room":3909,"kitchen_room":7454},"ends":{"kitchen_room":75,"hearth_room":125}}
+{"delay":10,"samples":{"hearth_room":6959,"outside":1470,"observation_room":3856,"kitchen_room":7715},"ends":{"hearth_room":200}}
+{"delay":15,"samples":{"observation_room":4223,"kitchen_room":7173,"hearth_room":8516,"outside":88},"ends":{"kitchen_room":34,"hearth_room":71,"observation_room":85,"outside":10}}
+{"delay":30,"samples":{"hearth_room":9727,"kitchen_room":2429,"observation_room":7247,"outside":597},"ends":{"hearth_room":50,"observation_room":116,"outside":10,"kitchen_room":24}}
+{"delay":45,"samples":{"observation_room":10793,"kitchen_room":2810,"hearth_room":5311,"outside":1086},"ends":{"outside":24,"observation_room":99,"kitchen_room":26,"hearth_room":51}}
+{"delay":60,"samples":{"hearth_room":5040,"outside":2141,"observation_room":10186,"kitchen_room":2633},"ends":{"outside":19,"kitchen_room":26,"observation_room":102,"hearth_room":53}}
+{"delay":90,"samples":{"outside":1871,"hearth_room":9177,"kitchen_room":6316,"observation_room":2636},"ends":{"outside":22,"kitchen_room":18,"hearth_room":105,"observation_room":55}}

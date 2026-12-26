@@ -1,0 +1,66 @@
+none {
+  rooms: {
+    bedroom: 800,
+    outside: 7470,
+    hearth_room: 4285,
+    observation_room: 4786,
+    kitchen_room: 2659
+  },
+  last: { '在做早饭（料理台）': 200 },
+  activity: { '在做早饭': 200 },
+  jar: 0
+}
+每15秒在观测间的人数 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,53,53,53,53,53,53,53,53,53,53,118,118,118,118,118,118,118,118,118,118,120,121,122,126,126,126,125,122,119,116,114,107,104,105,106,106,103,110,112,118,120,119,120,119,122,38,33,24,22,14,12,11,8,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+code {
+  rooms: {
+    bedroom: 800,
+    outside: 7470,
+    hearth_room: 4238,
+    observation_room: 3913,
+    kitchen_room: 3579
+  },
+  last: { '在做早饭（料理台）': 200 },
+  activity: { '在做早饭': 200 },
+  jar: 200
+}
+每15秒在观测间的人数 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,53,53,53,53,53,53,53,53,53,53,200,83,83,83,83,83,83,83,83,83,83,85,88,91,95,97,96,94,91,91,90,87,85,84,84,83,83,90,89,91,95,98,100,99,100,38,34,24,22,18,13,8,6,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+timeline [{"bedroom":200},{"bedroom":200},{"bedroom":200},{"bedroom":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"outside":200},{"hearth_room":200},{"hearth_room":200},{"hearth_room":200},{"hearth_room":200},{"hearth_room":200},{"hearth_room":200},{"hearth_room":200},{"hearth_room":200},{"hearth_room":200},{"hearth_room":200},{"outside":147,"observation_room":53},{"outside":147,"observation_room":53},{"outside":147,"observation_room":53},{"outside":147,"observation_room":53},{"outside":147,"observation_room":53},{"outside":147,"observation_room":53},{"outside":147,"observation_room":53},{"outside":147,"observation_room":53},{"outside":147,"observation_room":53},{"outside":147,"observation_room":53},{"observation_room":200},{"observation_room":83,"kitchen_room":44,"hearth_room":73},{"observation_room":83,"kitchen_room":44,"hearth_room":73},{"observation_room":83,"kitchen_room":44,"hearth_room":73},{"observation_room":83,"kitchen_room":44,"hearth_room":73},{"observation_room":83,"kitchen_room":44,"hearth_room":73},{"observation_room":83,"kitchen_room":44,"hearth_room":73},{"observation_room":83,"kitchen_room":44,"hearth_room":73},{"observation_room":83,"kitchen_room":44,"hearth_room":73},{"observation_room":83,"kitchen_room":44,"hearth_room":73},{"observation_room":83,"kitchen_room":44,"hearth_room":73},{"observation_room":85,"kitchen_room":48,"hearth_room":67},{"observation_room":88,"kitchen_room":48,"hearth_room":64},{"observation_room":91,"kitchen_room":50,"hearth_room":59},{"observation_room":95,"kitchen_room":53,"hearth_room":52},{"observation_room":97,"kitchen_room":54,"hearth_room":49},{"observation_room":96,"kitchen_room":58,"hearth_room":46},{"observation_room":94,"kitchen_room":59,"hearth_room":47},{"observation_room":91,"kitchen_room":59,"hearth_room":50},{"observation_room":91,"kitchen_room":59,"hearth_room":50},{"observation_room":90,"kitchen_room":59,"hearth_room":51},{"observation_room":87,"kitchen_room":58,"hearth_room":55},{"observation_room":85,"kitchen_room":57,"hearth_room":58},{"observation_room":84,"kitchen_room":55,"hearth_room":61},{"observation_room":84,"kitchen_room":54,"hearth_room":62},{"observation_room":83,"kitchen_room":51,"hearth_room":66},{"observation_room":83,"kitchen_room":48,"hearth_room":69},{"kitchen_room":41,"observation_room":90,"hearth_room":69},{"kitchen_room":41,"observation_room":89,"hearth_room":70},{"kitchen_room":39,"observation_room":91,"hearth_room":70},{"kitchen_room":36,"observation_room":95,"hearth_room":69},{"kitchen_room":35,"observation_room":98,"hearth_room":67},{"kitchen_room":36,"observation_room":100,"hearth_room":64},{"kitchen_room":38,"observation_room":99,"hearth_room":63},{"kitchen_room":40,"observation_room":100,"hearth_room":60},{"kitchen_room":140,"observation_room":38,"hearth_room":22},{"kitchen_room":151,"observation_room":34,"hearth_room":15},{"kitchen_room":165,"observation_room":24,"hearth_room":11},{"kitchen_room":169,"observation_room":22,"hearth_room":9},{"kitchen_room":175,"observation_room":18,"hearth_room":7},{"kitchen_room":184,"observation_room":13,"hearth_room":3},{"kitchen_room":191,"observation_room":8,"hearth_room":1},{"kitchen_room":193,"observation_room":6,"hearth_room":1},{"kitchen_room":195,"observation_room":4,"hearth_room":1},{"kitchen_room":200},{"kitchen_room":200},{"kitchen_room":200},{"kitchen_room":200},{"kitchen_room":200},{"kitchen_room":200},{"kitchen_room":200},{"kitchen_room":200},{"kitchen_room":200},{"kitchen_room":200},{"kitchen_room":200},{"kitchen_room":200},{"kitchen_room":200},{"kitchen_room":200},{"kitchen_room":200},{"kitchen_room":200},{"kitchen_room":200},{"kitchen_room":200},{"kitchen_room":200},{"kitchen_room":200},{"kitchen_room":200},{"kitchen_room":75,"hearth_room":125}]
+study {
+  rooms: {
+    bedroom: 800,
+    outside: 7470,
+    hearth_room: 3212,
+    observation_room: 6143,
+    kitchen_room: 2375
+  },
+  last: { '在做早饭（料理台）': 200 },
+  activity: { '在做早饭': 200 },
+  jar: 200
+}
+每15秒在观测间的人数 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,53,53,53,53,53,53,53,53,53,53,200,150,150,150,150,150,150,150,150,150,150,152,152,152,154,155,155,155,154,152,149,149,149,151,150,151,154,153,153,155,160,161,164,164,166,50,38,29,26,22,14,12,7,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+write {
+  rooms: {
+    bedroom: 800,
+    outside: 7470,
+    hearth_room: 3652,
+    observation_room: 5573,
+    kitchen_room: 2505
+  },
+  last: { '在做早饭（料理台）': 200 },
+  activity: { '在做早饭': 200 },
+  jar: 200
+}
+每15秒在观测间的人数 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,53,53,53,53,53,53,53,53,53,53,200,137,137,137,137,137,137,137,137,137,137,139,140,142,144,144,143,142,138,135,133,130,129,130,131,130,128,131,132,133,140,143,145,145,146,45,34,28,24,22,13,8,4,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+other {
+  rooms: {
+    bedroom: 800,
+    outside: 7470,
+    hearth_room: 4249,
+    observation_room: 4850,
+    kitchen_room: 2631
+  },
+  last: { '在做早饭（料理台）': 200 },
+  activity: { '在做早饭': 200 },
+  jar: 200
+}
+每15秒在观测间的人数 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,53,53,53,53,53,53,53,53,53,53,200,118,118,118,118,118,118,118,118,118,118,120,121,122,126,126,126,125,122,119,116,114,107,104,105,106,106,103,110,112,118,120,119,120,119,40,32,27,18,16,8,6,5,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
